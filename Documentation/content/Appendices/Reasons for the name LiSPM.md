@@ -9,7 +9,7 @@
   microscope.
 - “Li” like a lightweight version of “lightweight”. It’s a lightweight
   microscope.
-- LiSTM is written similar to LispM (Lisp Machine) which is a cool, remarkably
+- LiSPM is written similar to LispM (Lisp Machine) which is a cool, remarkably
   technical idea.
 - “Li” in Portuguese means read in the past tense. I read a lot to make it
   possible.
